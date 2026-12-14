@@ -434,7 +434,7 @@
     <string name="botdrop_open_browser_signin">Open Browser to Sign In</string>
     <string name="botdrop_connect_im_channels">Connect IM Channels</string>
     <string name="botdrop_discord_intro">Create a bot on Discord Developer Portal and paste the bot token below.</string>
-    <string name="botdrop_discord_steps">Required steps: 1) Create bot and copy token; 2) Add bot to your server(guild).</string>
+    <string name="botdrop_discord_steps">Required steps: 1) Create bot and copy token; 2) Add bot to your server (guild).</string>
     <string name="botdrop_bot_token">Bot Token</string>
     <string name="botdrop_bot_token_hint">Bot token</string>
     <string name="botdrop_guild_id">Guild ID</string>
@@ -457,7 +457,7 @@
     <string name="botdrop_app_secret">App Secret</string>
     <string name="botdrop_feishu_user_id_next_step">Feishu User ID (for the next step)</string>
     <string name="botdrop_feishu_user_id_hint">ou_xxx...</string>
-    <string name="botdrop_feishu_steps">Step 1: Save with only App ID + App Secret.\nStep 2: Message the bot to get your user id (ou_...).\nStep 3: Paste user id here, save, and restart gateway.</string>
+    <string name="botdrop_feishu_steps">Step 1: Save with only App ID + App Secret.\nStep 2: Message the bot to get your User ID (ou_...).\nStep 3: Paste the User ID here, save, and restart gateway.</string>
     <string name="botdrop_qqbot_steps">Steps: 1) Create a bot at q.qq.com; 2) Copy AppID and AppSecret; 3) Fill in below and connect.</string>
     <string name="botdrop_open_feishu_console">Open Feishu Console</string>
     <string name="botdrop_open_qqbot_console">Open QQ Open Platform</string>
@@ -491,7 +491,7 @@
     <string name="botdrop_no_browser_available">No browser available</string>
     <string name="botdrop_service_not_connected">Service not connected</string>
     <string name="botdrop_failed_openclaw_backup_restore">Failed to restore OpenClaw data</string>
-    <string name="botdrop_no_openclaw_data_folder">No OpenClaw data folder available to backup</string>
+    <string name="botdrop_no_openclaw_data_folder">No OpenClaw data folder available to back up</string>
     <string name="botdrop_openclaw_backup_created">OpenClaw backup created:\n%1$s\nIncludes full .openclaw and botdrop folders.</string>
     <string name="botdrop_openclaw_not_running">OpenClaw gateway is not running</string>
     <string name="botdrop_web_ui_still_starting">Web UI is still starting. Opened directly; please refresh in browser if needed.</string>
@@ -551,7 +551,7 @@
     <string name="botdrop_backup_permission_denied">Cannot check for OpenClaw backup because storage permission is not granted.</string>
     <string name="botdrop_no_openclaw_backup_found">No OpenClaw backup found in: %1$s. Continue with a fresh setup.</string>
     <string name="botdrop_restore_openclaw_setup_title">Restore OpenClaw data before setup?</string>
-    <string name="botdrop_restore_openclaw_setup_message">A saved OpenClaw backup was found. Restore will replace current .openclaw folder, then jump to Dashboard. Choose Start from scratch to continue normal setup.</string>
+    <string name="botdrop_restore_openclaw_setup_message">A saved OpenClaw backup was found. Restore will replace the current .openclaw folder, then jump to Dashboard. Choose Start from scratch to continue normal setup.</string>
     <string name="botdrop_restore_data_button">Restore data</string>
     <string name="botdrop_start_from_scratch">Start from scratch</string>
     <string name="botdrop_openclaw_data_restored">OpenClaw data restored</string>
@@ -569,7 +569,7 @@
     <string name="botdrop_qqbot_app_id_hint">AppID</string>
     <string name="botdrop_qqbot_app_secret_hint">AppSecret</string>
     <string name="botdrop_telegram_setup_help">Open the setup bot to create your Telegram bot and get your User ID.</string>
-    <string name="botdrop_feishu_setup_steps">Step 1: Tap Connect &amp; Start with only App ID + App Secret.\nStep 2: Message the setup bot after connect to get your User ID.\nStep 3: Paste the user id here, then tap Connect &amp; Start again.</string>
+    <string name="botdrop_feishu_setup_steps">Step 1: Tap Connect &amp; Start with only App ID + App Secret.\nStep 2: Message the setup bot after connect to get your User ID.\nStep 3: Paste the User ID here, then tap Connect &amp; Start again.</string>
     <string name="botdrop_add_custom_provider">Add custom provider</string>
     <string name="botdrop_api_key_required_for_provider">API key is required for this provider</string>
     <string name="botdrop_backup_permission_denied_with_manual_restore">Cannot restore OpenClaw backup automatically because storage permission is not granted. You can restore manually later.</string>
