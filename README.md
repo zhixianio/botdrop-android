@@ -2,13 +2,14 @@
 
 Run AI agents on your Android phone — no terminal, no CLI, just a guided setup.
 
-BotDrop wraps [OpenClaw](https://github.com/nicepkg/openclaw) into a user-friendly Android app. Install, configure, and manage your AI agent in 4 simple steps.
+BotDrop wraps [OpenClaw](https://github.com/openclaw/openclaw) into a user-friendly Android app. Install, configure, and manage your AI agent in 4 simple steps.
 
 ## Features
 
 - **Guided 4-step setup** — Agent → Install → Auth → Channel
 - **Multi-provider support** — Anthropic, OpenAI, Google Gemini, OpenRouter, and more
-- **Telegram & Discord integration** — Chat with your agent through your favorite messenger
+- **Messenger integration** — Chat with your agent through Telegram, Discord, Feishu, or QQ
+- **Phone automation** — Built-in Shizuku integration lets your agent operate Android apps (optional)
 - **Background gateway** — Keeps your agent running with auto-restart
 - **No terminal required** — Everything happens through the GUI
 
@@ -29,8 +30,8 @@ Prerequisites:
 Prepare the OpenClaw runtime and QQ plugin before building; they are required for the app's offline setup.
 
 ```bash
-git clone https://github.com/louzhixian/botdrop.git
-cd botdrop
+git clone https://github.com/zhixianio/botdrop-android.git
+cd botdrop-android
 
 export BOTDROP_BUNDLED_OPENCLAW_VERSION=2026.3.13
 QQBOT_VERSION=1.5.4
