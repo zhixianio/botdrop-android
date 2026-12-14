@@ -38,8 +38,10 @@ $JAVA_HOME/bin/java -version
 export JAVA_HOME=/opt/homebrew/opt/openjdk@17
 ./gradlew clean assembleDebug
 
-# Output: app/build/outputs/apk/debug/botdrop-app_*_debug.apk
+# Output: app/build/outputs/apk/debug/botdrop-app_<variant>-debug_arm64-v8a.apk
 ```
+
+**Offline OpenClaw bundle:** Without `BOTDROP_OPENCLAW_BUNDLE_TGZ` (and `BOTDROP_QQBOT_PLUGIN_DIR`), the build still succeeds but skips the offline OpenClaw/QQ plugin assets that the app's offline setup relies on. See `README.md` → "Build from Source" for preparing them with `scripts/build-openclaw-bundle.sh` and `scripts/build-qqbot-plugin-bundle.sh`.
 
 **Run tests:**
 ```bash
@@ -79,10 +81,11 @@ adb logcat | grep -E "BotDrop|Termux"
 
 ## Bootstrap Management
 
-**Current strategy:** Use `/releases/latest/download/` from botdrop-packages
+**Current strategy:** Download `bootstrap-aarch64.zip` from the `bootstrap-latest` release tag of botdrop-packages (`/releases/download/bootstrap-latest/`, see `downloadBootstrap` in `app/build.gradle`)
 
-- Latest release should always point to a stable, tested bootstrap
-- To rollback: Change latest release in GitHub, no code changes needed
+- The `bootstrap-latest` release should always hold a stable, tested bootstrap
+- To rollback: Replace the assets on the `bootstrap-latest` release in GitHub, no code changes needed
+- The download is skipped if the zip already exists (e.g. pre-fetched by CI)
 - See `docs/troubleshooting/2026-02-09-slim-bootstrap-ssl-issue.md` for details
 
 ## Common Issues
@@ -131,4 +134,4 @@ See: `docs/troubleshooting/2026-02-09-telegram-fetch-ipv6-issue.md`
 
 ---
 
-_Last updated: 2026-02-09_
+_Last updated: 2026-12-14_
